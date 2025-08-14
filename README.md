@@ -1,0 +1,1 @@
+# Hide-Close-X-Button-in-APEX-Modal-Dialog-page
